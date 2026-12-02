@@ -1,7 +1,7 @@
 [project]
 name = "docpilot"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI assistant that answers questions about your documents, with sources"
 readme = "README.md"
 authors = [
     { name = "Neel66337", email = "Neel66337@gmail.com" }
